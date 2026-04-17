@@ -1,0 +1,9 @@
+[
+  "amount",
+  "hour_of_day",
+  "txn_velocity_1min",
+  "txn_velocity_10min",
+  "merchant_risk_score",
+  "amount_vs_avg_ratio",
+  "is_international"
+]
